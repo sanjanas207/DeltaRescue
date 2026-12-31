@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: deltarescue-api
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt && mkdir -p build && gcc -std=c11 -O2 -Wall -Wextra -Wpedantic -fPIC -shared c_engine/*.c -o build/libdeltarescue.so && python tools/osm_to_csv.py data/Bengaluru_central.osm data/bengaluru_roads.csv
+    startCommand: uvicorn backend.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health

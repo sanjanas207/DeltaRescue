@@ -1,0 +1,11 @@
+{
+  "node_count": 5,
+  "directed_edge_count": 5,
+  "coordinates": [
+    {"index":0,"osm_node_id":"sample-0","lat":12.9716,"lon":77.5946},
+    {"index":1,"osm_node_id":"sample-1","lat":12.9720,"lon":77.6000},
+    {"index":2,"osm_node_id":"sample-2","lat":12.9760,"lon":77.6030},
+    {"index":3,"osm_node_id":"sample-3","lat":12.9790,"lon":77.6080},
+    {"index":4,"osm_node_id":"sample-4","lat":12.9680,"lon":77.6020}
+  ]
+}

@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?><osm version="0.6" generator="Overpass API 0.7.62.4 2390de5a">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-12-16T04:30:35Z"/>
+
+  <node id="248459794" lat="12.9743274" lon="77.6077326"/>
+  <node id="248459820" lat="12.9751867" lon="77.6041502"/>
+  <node id="423784680" lat="12.9759656" lon="77.6043027"/>
+  <node id="1837595257" lat="12.9739390" lon="77.6054348"/>
+  <node id="1837595258" lat="12.9748034" lon="77.6057121"/>
+  <node id="3343241170" lat="12.9746081" lon="77.6065420">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3343241189" lat="12.9748324" lon="77.6055843"/>
+  <node id="4562270106" lat="12.9766328" lon="77.6019835">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6278093123" lat="12.9745113" lon="77.6069506"/>
+  <node id="6584009917" lat="12.9750479" lon="77.6046942"/>
+  <node id="6797111382" lat="12.9750606" lon="77.6051646"/>
+  <node id="6797112085" lat="12.9756366" lon="77.6053136">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="6797112089" lat="12.9749959" lon="77.6051487">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="6797112090" lat="12.9757181" lon="77.6053346"/>
+  <node id="6797112091" lat="12.9756540" lon="77.6053181"/>
+  <node id="6797112094" lat="12.9749431" lon="77.6051351"/>
+  <node id="7132452574" lat="12.9754287" lon="77.6065055">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="MG Road Metro Station"/>
+    <tag k="name:en" v="MG Road Metro Station"/>
+    <tag k="name:kn" v="ಮಹಾತ್ಮ ಗಾಂಧಿ ರಸ್ತೆ"/>
+    <tag k="network" v="BMTC"/>
+    <tag k="network:wikidata" v="Q3345039"/>
+    <tag k="network:wikipedia" v="en:Bengaluru Metropolitan Transport Corporation"/>
+    <tag k="operator" v="BMTC"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="7676373070" lat="12.9766374" lon="77.6018644"/>
+  <node id="8505642726" lat="12.9765629" lon="77.6022281"/>
+  <node id="8505642728" lat="12.9762352" lon="77.6036340"/>
+  <node id="8505642729" lat="12.9760796" lon="77.6042861"/>
+  <node id="8505642730" lat="12.9758014" lon="77.6054449"/>
+  <node id="9540035571" lat="12.9748465" lon="77.6055212"/>
+  <node id="9540035581" lat="12.9747918" lon="77.6057645"/>
+  <node id="9835980902" lat="12.9747647" lon="77.6057015"/>
+  <node id="9835980910" lat="12.9749907" lon="77.6051473"/>
+  <node id="9981910297" lat="12.9741815" lon="77.6065475"/>
+  <node id="9981910298" lat="12.9738474" lon="77.6064592">
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="9981910299" lat="12.9737982" lon="77.6064619"/>
+  <node id="9981910312" lat="12.9744714" lon="77.6058778"/>
+  <node id="9981910313" lat="12.9747468" lon="77.6059510"/>
+  <node id="9981998132" lat="12.9758267" lon="77.6048758"/>
+  <node id="10005889018" lat="12.9759093" lon="77.6045392"/>
+  <node id="10016159586" lat="12.9755262" lon="77.6027863"/>
+  <node id="10016159606" lat="12.9747093" lon="77.6059410">
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10120941886" lat="12.9755231" lon="77.6028006">
+    <tag k="crossing" v="marked"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10284516197" lat="12.9747439" lon="77.6061403">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10284516198" lat="12.9748896" lon="77.6061741"/>
+  <node id="10284516199" lat="12.9747032" lon="77.6061309"/>
+  <node id="10284516200" lat="12.9747517" lon="77.6061421">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="10284516202" lat="12.9741933" lon="77.6068628"/>
+  <node id="10284516204" lat="12.9744713" lon="77.6069395">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10713549349" lat="12.9753116" lon="77.6074434"/>
+  <node id="10991375244" lat="12.9750244" lon="77.6047852"/>
+  <node id="10991399129" lat="12.9748887" lon="77.6053438"/>
+  <node id="10991399130" lat="12.9748532" lon="77.6053329"/>
+  <node id="10991399131" lat="12.9744227" lon="77.6051965"/>
+  <node id="10994601389" lat="12.9744417" lon="77.6069314">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="11215576579" lat="12.9750540" lon="77.6046678"/>
+  <node id="11283488168" lat="12.9741367" lon="77.6068752">
+    <tag k="amenity" v="parking_entrance"/>
+    <tag k="parking" v="underground"/>
+  </node>
+  <node id="11283488169" lat="12.9741429" lon="77.6068492"/>
+  <node id="11383482024" lat="12.9752081" lon="77.6074118"/>
+  <node id="11961205352" lat="12.9746734" lon="77.6062613"/>
+  <node id="11961205353" lat="12.9746597" lon="77.6063194"/>
+  <node id="11961205354" lat="12.9747680" lon="77.6062864">
+    <tag k="amenity" v="parking_entrance"/>
+  </node>
+  <node id="11961205356" lat="12.9747117" lon="77.6062715"/>
+  <node id="12051454912" lat="12.9743483" lon="77.6076409">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12078221470" lat="12.9756358" lon="77.6056816"/>
+  <node id="12146187994" lat="12.9745439" lon="77.6068128"/>
+  <node id="12146209002" lat="12.9752196" lon="77.6073644"/>
+  <node id="12146209008" lat="12.9745774" lon="77.6068214"/>
+  <node id="12146209009" lat="12.9745878" lon="77.6068241">
+    <tag k="access" v="no"/>
+    <tag k="barrier" v="gate"/>
+    <tag k="locked" v="yes"/>
+  </node>
+  <node id="12425958281" lat="12.9751574" lon="77.6073658"/>
+  <node id="12425958282" lat="12.9748525" lon="77.6072811"/>
+  <node id="12425958283" lat="12.9749454" lon="77.6069149"/>
+  <node id="12483048822" lat="12.9751524" lon="77.6042812">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12823561838" lat="12.9744788" lon="77.6069068">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12823561839" lat="12.9741317" lon="77.6068040"/>
+  <node id="12823561840" lat="12.9745188" lon="77.6069187"/>
+  <node id="12895426494" lat="12.9746975" lon="77.6059379">
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="13428002766" lat="12.9753321" lon="77.6035633"/>
+  <node id="13428002778" lat="12.9753824" lon="77.6033625"/>
+  <node id="13428002783" lat="12.9752046" lon="77.6040731">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13449397259" lat="12.9753442" lon="77.6052380"/>
+  <node id="13449397260" lat="12.9751714" lon="77.6051933"/>
+  <node id="13449411757" lat="12.9756654" lon="77.6053210"/>
+  <node id="13449411766" lat="12.9751359" lon="77.6073598"/>
+  <node id="13449411804" lat="12.9747190" lon="77.6062734"/>
+  <node id="13449411852" lat="12.9747166" lon="77.6050853"/>
+  <node id="13449411853" lat="12.9748851" lon="77.6051277"/>
+  <node id="13449411854" lat="12.9749022" lon="77.6051320"/>
+  <node id="13449411855" lat="12.9749157" lon="77.6051354"/>
+  <node id="13449411856" lat="12.9749413" lon="77.6051418"/>
+  <node id="13449411901" lat="12.9748360" lon="77.6053277"/>
+  <node id="13449411904" lat="12.9744676" lon="77.6069035"/>
+  <node id="13449411905" lat="12.9744598" lon="77.6069364"/>
+  <node id="13449411911" lat="12.9744861" lon="77.6069436"/>
+  <node id="13449411912" lat="12.9744942" lon="77.6069114"/>
+  <node id="13449411913" lat="12.9747222" lon="77.6059445"/>
+  <node id="13449411915" lat="12.9747809" lon="77.6057058"/>
+  <node id="13449411917" lat="12.9748667" lon="77.6053370"/>
+  <node id="13449411947" lat="12.9745691" lon="77.6068193"/>
+  <node id="13449411950" lat="12.9747015" lon="77.6062688"/>
+  <node id="13449411951" lat="12.9747339" lon="77.6061380"/>
+  <node id="13449411959" lat="12.9749649" lon="77.6051407"/>
+  <node id="14103094587" lat="12.9754575" lon="77.6030624"/>
+  <way id="48166762">
+    <nd ref="248459794"/>
+    <nd ref="12051454912"/>
+    <nd ref="6278093123"/>
+    <nd ref="12823561840"/>
+    <nd ref="12146187994"/>
+    <nd ref="3343241170"/>
+    <nd ref="11961205353"/>
+    <nd ref="11961205352"/>
+    <nd ref="10284516199"/>
+    <nd ref="9981910313"/>
+    <nd ref="9540035581"/>
+    <nd ref="1837595258"/>
+    <nd ref="3343241189"/>
+    <nd ref="9540035571"/>
+    <nd ref="10991399129"/>
+    <nd ref="13449411856"/>
+    <nd ref="6797112094"/>
+    <nd ref="10991375244"/>
+    <nd ref="6584009917"/>
+    <nd ref="11215576579"/>
+    <nd ref="12483048822"/>
+    <nd ref="248459820"/>
+    <nd ref="13428002783"/>
+    <nd ref="13428002766"/>
+    <nd ref="13428002778"/>
+    <nd ref="14103094587"/>
+    <nd ref="10120941886"/>
+    <nd ref="10016159586"/>
+    <tag k="abutters" v="mixed"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="30"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Church Street"/>
+    <tag k="name:kn" v="ಚರ್ಚ್ ಬೀದಿ"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="separate"/>
+    <tag k="surface" v="sett"/>
+    <tag k="width" v="5.5"/>
+  </way>
+  <way id="172920292">
+    <nd ref="1837595258"/>
+    <nd ref="13449411915"/>
+    <nd ref="9835980902"/>
+    <nd ref="1837595257"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="435249314">
+    <nd ref="11383482024"/>
+    <nd ref="12146209002"/>
+    <nd ref="7132452574"/>
+    <nd ref="12078221470"/>
+    <nd ref="6797112090"/>
+    <nd ref="9981998132"/>
+    <nd ref="10005889018"/>
+    <nd ref="423784680"/>
+    <tag k="alt_name" v="M G Road"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="5.5"/>
+    <tag k="maxspeed" v="30"/>
+    <tag k="name" v="Mahatma Gandhi Road"/>
+    <tag k="name:etymology:wikidata" v="Q1001"/>
+    <tag k="name:kn" v="ಮಹಾತ್ಮ ಗಾಂಧಿ ರಸ್ತೆ"/>
+    <tag k="note" v="Whitetopping work planned based on tenders issued in 2024"/>
+    <tag k="old_name" v="South Parade"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:left" v="lane"/>
+    <tag k="parking:left:fee" v="yes"/>
+    <tag k="parking:left:orientation" v="parallel"/>
+    <tag k="parking:right" v="no"/>
+    <tag k="short_name" v="MG Road"/>
+    <tag k="sidewalk" v="separate"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="724753108">
+    <nd ref="6797112094"/>
+    <nd ref="13449411959"/>
+    <nd ref="9835980910"/>
+    <nd ref="6797112089"/>
+    <nd ref="6797111382"/>
+    <nd ref="13449397260"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1089717994">
+    <nd ref="9981910299"/>
+    <nd ref="9981910298"/>
+    <nd ref="9981910297"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1089717998">
+    <nd ref="9981910313"/>
+    <nd ref="13449411913"/>
+    <nd ref="10016159606"/>
+    <nd ref="12895426494"/>
+    <nd ref="9981910312"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1124636161">
+    <nd ref="10284516199"/>
+    <nd ref="13449411951"/>
+    <nd ref="10284516197"/>
+    <nd ref="10284516200"/>
+    <nd ref="10284516198"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1124636163">
+    <nd ref="6278093123"/>
+    <nd ref="13449411911"/>
+    <nd ref="10284516204"/>
+    <nd ref="13449411905"/>
+    <nd ref="10994601389"/>
+    <nd ref="10284516202"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="1183600683">
+    <nd ref="10991399129"/>
+    <nd ref="13449411917"/>
+    <nd ref="10991399130"/>
+    <nd ref="13449411901"/>
+    <nd ref="10991399131"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1196514128">
+    <nd ref="7676373070"/>
+    <nd ref="4562270106"/>
+    <nd ref="8505642726"/>
+    <nd ref="8505642728"/>
+    <nd ref="8505642729"/>
+    <nd ref="8505642730"/>
+    <nd ref="10713549349"/>
+    <tag k="alt_name" v="M G Road"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="5.5"/>
+    <tag k="maxspeed" v="30"/>
+    <tag k="name" v="Mahatma Gandhi Road"/>
+    <tag k="name:etymology:wikidata" v="Q1001"/>
+    <tag k="name:kn" v="ಮಹಾತ್ಮ ಗಾಂಧಿ ರಸ್ತೆ"/>
+    <tag k="note" v="Whitetopping work planned based on tenders issued in 2024"/>
+    <tag k="old_name" v="South Parade"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="short_name" v="MG Road"/>
+    <tag k="sidewalk" v="separate"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1217769150">
+    <nd ref="10284516202"/>
+    <nd ref="11283488169"/>
+    <nd ref="11283488168"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1290059671">
+    <nd ref="11961205354"/>
+    <nd ref="13449411804"/>
+    <nd ref="11961205356"/>
+    <nd ref="13449411950"/>
+    <nd ref="11961205352"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="1343003782">
+    <nd ref="12146209009"/>
+    <nd ref="12425958283"/>
+    <nd ref="12425958282"/>
+    <nd ref="13449411766"/>
+    <nd ref="12425958281"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="1385089161">
+    <nd ref="12823561840"/>
+    <nd ref="13449411912"/>
+    <nd ref="12823561838"/>
+    <nd ref="13449411904"/>
+    <nd ref="12823561839"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="1466372619">
+    <nd ref="13449397259"/>
+    <nd ref="6797112085"/>
+    <nd ref="6797112091"/>
+    <nd ref="13449411757"/>
+    <nd ref="6797112090"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1466372620">
+    <nd ref="13449397260"/>
+    <nd ref="13449397259"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+    <tag k="tunnel" v="building_passage"/>
+  </way>
+  <way id="1466372651">
+    <nd ref="13449411856"/>
+    <nd ref="13449411855"/>
+    <nd ref="13449411854"/>
+    <nd ref="13449411853"/>
+    <nd ref="13449411852"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="1481653766">
+    <nd ref="12146187994"/>
+    <nd ref="13449411947"/>
+    <nd ref="12146209008"/>
+    <nd ref="12146209009"/>
+    <tag k="access" v="no"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+
+</osm>
